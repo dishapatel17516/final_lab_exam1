@@ -1,6 +1,6 @@
 name = input("enter your name")
-age = input("enter your age")
-weight = input("enter your weight")
+age = int(input("enter your age"))
+weight = int(input("enter your weight"))
 
 if 18 <= age <= 65 and weight >= 50:
   eligiblity = "eligible"
